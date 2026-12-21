@@ -3,7 +3,7 @@
 
 package:
   name: r-coranking
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ec21321f543285242eb7eec9585713a0dabee1859899cbe988f9876fe62584de
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
